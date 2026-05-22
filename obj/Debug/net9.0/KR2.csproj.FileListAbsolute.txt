@@ -1,0 +1,14 @@
+C:\Users\Crys\Desktop\hhkl\KR2\bin\Debug\net9.0\KR2.exe
+C:\Users\Crys\Desktop\hhkl\KR2\bin\Debug\net9.0\KR2.deps.json
+C:\Users\Crys\Desktop\hhkl\KR2\bin\Debug\net9.0\KR2.runtimeconfig.json
+C:\Users\Crys\Desktop\hhkl\KR2\bin\Debug\net9.0\KR2.dll
+C:\Users\Crys\Desktop\hhkl\KR2\bin\Debug\net9.0\KR2.pdb
+C:\Users\Crys\Desktop\hhkl\KR2\obj\Debug\net9.0\KR2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Crys\Desktop\hhkl\KR2\obj\Debug\net9.0\KR2.AssemblyInfoInputs.cache
+C:\Users\Crys\Desktop\hhkl\KR2\obj\Debug\net9.0\KR2.AssemblyInfo.cs
+C:\Users\Crys\Desktop\hhkl\KR2\obj\Debug\net9.0\KR2.csproj.CoreCompileInputs.cache
+C:\Users\Crys\Desktop\hhkl\KR2\obj\Debug\net9.0\KR2.dll
+C:\Users\Crys\Desktop\hhkl\KR2\obj\Debug\net9.0\refint\KR2.dll
+C:\Users\Crys\Desktop\hhkl\KR2\obj\Debug\net9.0\KR2.pdb
+C:\Users\Crys\Desktop\hhkl\KR2\obj\Debug\net9.0\KR2.genruntimeconfig.cache
+C:\Users\Crys\Desktop\hhkl\KR2\obj\Debug\net9.0\ref\KR2.dll
